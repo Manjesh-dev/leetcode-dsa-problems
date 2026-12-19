@@ -4,6 +4,10 @@ class Solution {
         int r= 0;
         int max = 0;
         HashSet<Character> set = new HashSet<>();
+
+        if(s.length() == 0){
+            return 0;
+        }
         
         while(r<s.length()){
             while(set.contains(s.charAt(r))){
